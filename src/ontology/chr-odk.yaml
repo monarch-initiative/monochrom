@@ -18,7 +18,8 @@ import_group:
   - id: ncbitaxon
     mirror_from: http://purl.obolibrary.org/obo/ncbitaxon/subsets/taxslim.owl
 primary_release: full
-reasoner: ELK
+robot:
+  reasoner: ELK
 release_artefacts:
 - full
 - base
